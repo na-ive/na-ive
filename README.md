@@ -14,7 +14,7 @@ over until it is bulletproof.
 
 ### Tech Stack
 
-<a href="https://skillicons.dev">
+<a href="#">
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,python,mysql,postgres,git,linux&theme=dark" />
 </a>
 
