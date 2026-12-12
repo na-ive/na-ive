@@ -4,8 +4,6 @@
 
 <a href="https://github.com/na-ive/nandoroid-shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nandoroid-shell-dark.svg"><img src="assets/project-nandoroid-shell-light.svg" width="49%" alt="nandoroid-shell"></picture></a>&nbsp;<a href="https://github.com/na-ive/wallpapers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wallpapers-dark.svg"><img src="assets/project-wallpapers-light.svg" width="49%" alt="wallpapers"></picture></a>
 
-<a href="https://github.com/na-ive/naivestream"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-naivestream-dark.svg"><img src="assets/project-naivestream-light.svg" width="49%" alt="naivestream"></picture></a>&nbsp;<a href="https://github.com/na-ive/qshellector"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-qshellector-dark.svg"><img src="assets/project-qshellector-light.svg" width="49%" alt="qshellector"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>

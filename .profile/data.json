@@ -1,0 +1,388 @@
+{
+ "key": "4eeb4d3f",
+ "stars": 250,
+ "contributions": 2097,
+ "repos": 18,
+ "followers": 7,
+ "languages": [
+  [
+   "QML",
+   3991008
+  ],
+  [
+   "TypeScript",
+   882919
+  ],
+  [
+   "C#",
+   648738
+  ],
+  [
+   "HTML",
+   523566
+  ],
+  [
+   "JavaScript",
+   184859
+  ],
+  [
+   "Blade",
+   99176
+  ],
+  [
+   "PHP",
+   94529
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 30
+ },
+ "pins": [
+  {
+   "name": "nandoroid-shell",
+   "url": "https://github.com/na-ive/nandoroid-shell",
+   "text": "An opinionated Quickshell-based Hyprland shell inspired by Android custom ROMs.",
+   "fork": false,
+   "stars": 194,
+   "language": "QML",
+   "topics": [
+    "quickshell",
+    "hyprland",
+    "linux",
+    "material-design",
+    "rice",
+    "nandoroid"
+   ]
+  },
+  {
+   "name": "wallpapers",
+   "url": "https://github.com/na-ive/wallpapers",
+   "text": "Personal collection of wallpapers sourced from the internet. Updated occasionally.",
+   "fork": false,
+   "stars": 48,
+   "language": null,
+   "topics": [
+    "anime",
+    "landscape",
+    "wallpaper",
+    "wallpapers"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "nandoroid-shell",
+   "url": "https://github.com/na-ive/nandoroid-shell",
+   "text": "An opinionated Quickshell-based Hyprland shell inspired by Android custom ROMs.",
+   "fork": false,
+   "stars": 194,
+   "language": "QML",
+   "topics": [
+    "quickshell",
+    "hyprland",
+    "linux",
+    "material-design",
+    "rice",
+    "nandoroid"
+   ]
+  },
+  {
+   "name": "wallpapers",
+   "url": "https://github.com/na-ive/wallpapers",
+   "text": "Personal collection of wallpapers sourced from the internet. Updated occasionally.",
+   "fork": false,
+   "stars": 48,
+   "language": null,
+   "topics": [
+    "anime",
+    "landscape",
+    "wallpaper",
+    "wallpapers"
+   ]
+  },
+  {
+   "name": "qshellector",
+   "url": "https://github.com/na-ive/qshellector",
+   "text": "A lightweight CLI tool to switch between QuickShell configurations with auto-detection, persistent selection, and per-shell keybind management.",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "naivestream",
+   "url": "https://github.com/na-ive/naivestream",
+   "text": "Personal anime streaming frontend built with Next.js. Browse, search, and watch anime with smart catalog and scheduling.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "anilist",
+    "anime",
+    "anime-streaming",
+    "better-sqlite3",
+    "nextjs",
+    "streaming",
+    "tailwindcss"
+   ]
+  },
+  {
+   "name": "oneverlay",
+   "url": "https://github.com/na-ive/oneverlay",
+   "text": "Compose, organize, and manage multiple streaming overlays in a single lightweight editor.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "browser-source",
+    "obs",
+    "overlay",
+    "react",
+    "stream-overlay",
+    "wysiwyg",
+    "obs-s",
+    "vite"
+   ]
+  },
+  {
+   "name": "nandoroid-cli",
+   "url": "https://github.com/na-ive/nandoroid-cli",
+   "text": "Command-line interface for NAnDoroid Shell.",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": [
+    "cli",
+    "linux",
+    "nandoroid"
+   ]
+  },
+  {
+   "name": "end4-pC",
+   "url": "https://github.com/na-ive/end4-pC",
+   "text": "Custom end4",
+   "fork": true,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "fso-course",
+   "url": "https://github.com/na-ive/fso-course",
+   "text": "https://fullstackopen.com/ exercises",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "nandoroid-docs",
+   "url": "https://github.com/na-ive/nandoroid-docs",
+   "text": "NAnDoroid-shell Documentation",
+   "fork": false,
+   "stars": 0,
+   "language": "MDX",
+   "topics": [
+    "astro",
+    "docs",
+    "nandoroid",
+    "starlight"
+   ]
+  },
+  {
+   "name": "lr-chirper",
+   "url": "https://github.com/na-ive/lr-chirper",
+   "text": "Laravel / Course / Getting Started with Laravel",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "todo-nextjs",
+   "url": "https://github.com/na-ive/todo-nextjs",
+   "text": "Simple TODO with Next.js",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "githubpage-v1",
+   "url": "https://github.com/na-ive/githubpage-v1",
+   "text": "github page source code",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "na-ive",
+   "url": "https://github.com/na-ive/na-ive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Aurery",
+   "url": "https://github.com/na-ive/Aurery",
+   "text": "Geometry AR Apps using Unity and Vuforia",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "na-ive.github.io",
+   "url": "https://github.com/na-ive/na-ive.github.io",
+   "text": "GitHub Page Portfolio",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "SimpleMathGame",
+   "url": "https://github.com/na-ive/SimpleMathGame",
+   "text": "Simple Math Game with PHP and MySQL",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "WebProgrammingExercises",
+   "url": "https://github.com/na-ive/WebProgrammingExercises",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "TemperatureConverter",
+   "url": "https://github.com/na-ive/TemperatureConverter",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  }
+ ]
+}
