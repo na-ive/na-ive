@@ -1,6 +1,6 @@
 {
- "key": "7da0b7d5",
- "stars": 252,
+ "key": "a34e1b6",
+ "stars": 253,
  "contributions": 2122,
  "repos": 18,
  "followers": 7,
@@ -157,7 +157,7 @@
    "url": "https://github.com/na-ive/nandoroid-shell",
    "text": "An opinionated Quickshell-based Hyprland shell inspired by Android custom ROMs.",
    "fork": false,
-   "stars": 195,
+   "stars": 196,
    "language": "QML",
    "topics": [
     "quickshell",
@@ -189,7 +189,7 @@
    "url": "https://github.com/na-ive/nandoroid-shell",
    "text": "An opinionated Quickshell-based Hyprland shell inspired by Android custom ROMs.",
    "fork": false,
-   "stars": 195,
+   "stars": 196,
    "language": "QML",
    "topics": [
     "quickshell",
